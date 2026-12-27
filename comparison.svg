@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 362" width="960" height="362" role="img" aria-label="The calendar rule leads on profit. DQN fills more demand.">
+<rect width="960" height="362" rx="10" fill="#f5f8fa"/>
+<text x="32" y="34" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="14" font-weight="700" fill="#007268">INVENTORY     /     200 SIMULATIONS     •     84 DAYS EACH</text>
+<text x="31" y="73" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="25" font-weight="700" fill="#142e3c">The calendar rule leads on profit. DQN fills more demand.</text>
+<text x="32" y="115" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#446273">Policy</text>
+<text x="270" y="115" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#446273">Mean profit per run</text>
+<text x="621" y="115" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#446273">Demand filled</text>
+<path d="M30 132 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="161" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Double DQN</text>
+<rect x="270" y="149" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="149" width="189.581" height="12" rx="3" fill="#067e71"/>
+<text x="567" y="161" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">6,011.10</text>
+<rect x="621" y="149" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="149" width="203.292" height="12" rx="3" fill="#3861ad"/>
+<text x="918" y="161" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">99.17%</text>
+<path d="M30 180 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="209" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Fixed lot</text>
+<rect x="270" y="197" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="197" width="178.125" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="209" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">5,647.86</text>
+<rect x="621" y="197" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="197" width="202.714" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="209" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">98.89%</text>
+<path d="M30 228 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="257" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Order up to</text>
+<rect x="270" y="245" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="245" width="171.968" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="257" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">5,452.65</text>
+<rect x="621" y="245" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="245" width="201.136" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="257" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">98.11%</text>
+<path d="M30 276 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="305" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Calendar</text>
+<rect x="270" y="293" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="293" width="193.466" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="305" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">6,134.30</text>
+<rect x="621" y="293" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="293" width="202.546" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="305" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">98.80%</text>
+</svg>

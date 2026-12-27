@@ -1,0 +1,33 @@
+{
+  "Double DQN": {
+    "profit": 6011.1,
+    "lost_units": 7.5,
+    "stockout_days": 2.49,
+    "fill_rate": 99.167
+  },
+  "Fixed lot": {
+    "profit": 5647.86,
+    "lost_units": 10.04,
+    "stockout_days": 2.46,
+    "fill_rate": 98.885
+  },
+  "Order up to": {
+    "profit": 5452.65,
+    "lost_units": 16.95,
+    "stockout_days": 3.94,
+    "fill_rate": 98.115
+  },
+  "Calendar": {
+    "profit": 6134.3,
+    "lost_units": 10.77,
+    "stockout_days": 3.88,
+    "fill_rate": 98.803
+  },
+  "paired_profit_difference": {
+    "mean": 363.24,
+    "bootstrap_95_pct": [
+      350.88,
+      376.59
+    ]
+  }
+}
